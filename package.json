@@ -32,7 +32,7 @@
     "@rollup/plugin-typescript": "^8.3.0",
     "copyfiles": "^2.4.1",
     "eslint": "^7.2.0",
-    "glob": "7.2.0",
+    "glob": "14.0.6",
     "jasmine": "^3.10.0",
     "karma": "^6.3.6",
     "karma-chrome-launcher": "^3.1.0",
